@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link href="css/style.css" rel="stylesheet" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="img/logo.svg" alt="Логотип" />
+      </div>
+      <div class="button">
+        <button>Войти</button>
+        <button>Зарегистрироваться</button>
+      </div>
+      <nav class="main">
+        <ul>
+          <li><a href="#">Главная</a></li>
+          <li><a href="#">Все продукты</a></li>
+          <li><a href="#">Вкусы</a></li>
+          <li><a href="#">Контакты</a></li>
+          <li><a href="#">О нас</a></li>
+        </ul>
+      </nav>
+        <div class="search">
+      <div class="search-box">
+        <img src="img/icons/search-normal.svg" alt="Поиск">
+        <input type="text" placeholder="Search"></input>
+      </div>
+    <img src="img/icons/shopping-cart.svg" alt="Корзина">
+    <img src="img/icons/user.svg" alt="Пользователь">
+
+    </header>
+    <section class="hero">
+<div class="container py-5">
+
+    <div id="multiCarousel" class="position-relative">
+      <div class="carousel-viewport">
+        <div class="carousel-track" id="carouselTrack">
+          <div class="carousel-cell">
+            <div class="car-img">
+              <img src="img/green.png" alt="green">
+            </div>
+            <div class="hero-text">
+            <h5 class="card-title">Зеленый шоколад</h5>
+            <p class="card-text">1 200₽</p>
+            <div class="card-stars">
+              <p class="card-text">4.5⭐</p>
+            </div>
+            <button class="btn-hero"><span><img src="img/icons/shopping-cart.svg" alt="Купить"></span>Купить</button>
+          </div></div>
+          <div class="carousel-cell">
+            <div class="car-img">
+              <img src="img/white.png" alt="white">
+            </div>
+            <div class="hero-text">
+            <h5 class="card-title">Белый шоколад</h5>
+            <p class="card-text">1 000₽</p>
+            <div class="card-stars">
+              <p class="card-text">3.5⭐</p>
+            </div>
+            <button class="btn-hero"><span><img src="img/icons/shopping-cart.svg" alt="Купить"></span>Купить</button>
+          </div></div>
+          <div class="carousel-cell">
+            <div class="car-img">
+              <img src="img/black.png" alt="dark">
+            </div>
+            <div class="hero-text">
+            <h5 class="card-title">Тёмный шоколад</h5>
+            <p class="card-text">1 500₽</p>
+            <div class="card-stars">
+              <p class="card-text">4.0⭐</p>
+            </div>
+            <button class="btn-hero"><span><img src="img/icons/shopping-cart.svg" alt="Купить"></span>Купить</button>
+          </div></div>
+          <div class="carousel-cell">
+            <div class="car-img">
+              <img src="img/blue.png" alt="blue">
+            </div>
+            <div class="hero-text">
+            <h5 class="card-title">Синий шоколад</h5>
+            <p class="card-text">1 300₽</p>
+            <div class="card-stars">
+              <p class="card-text">4.8⭐</p>
+            </div>
+            <button class="btn-hero"><span><img src="img/icons/shopping-cart.svg" alt="Купить"></span>Купить</button>
+          </div></div>
+          <div class="carousel-cell">
+            <div class="car-img">
+              <img src="img/pink.png" alt="pink">
+            </div>
+            <div class="hero-text">
+            <h5 class="card-title">Розовый шоколад</h5>
+            <p class="card-text">1 100₽</p>
+            <div class="card-stars">
+              <p class="card-text">3.2⭐</p>
+            </div>
+            <button class="btn-hero"><span><img src="img/icons/shopping-cart.svg" alt="Купить"></span>Купить</button>
+          </div></div>
+          <div class="carousel-cell">
+            <div class="car-img">
+              <img src="img/whitew.png" alt="whitew">
+            </div>
+            <div class="hero-text">
+            <h5 class="card-title">Белый шоколад с орехами</h5>
+            <p class="card-text">1 000₽</p>
+            <div class="card-stars">
+              <p class="card-text">3.8⭐</p>
+            </div>
+            <button class="btn-hero"><span><img src="img/icons/shopping-cart.svg" alt="Купить"></span>Купить</button>
+          </div></div>
+          <div class="carousel-cell">
+            <div class="car-img">
+              <img src="img/orexi.png" alt="orexi">
+            </div>
+            <div class="hero-text">
+            <h5 class="card-title">Ореховый шоколад</h5>
+            <p class="card-text">1 500₽</p>
+            <div class="card-stars">
+              <p class="card-text">4.2⭐</p>
+            </div>
+            <button class="btn-hero"><span><img src="img/icons/shopping-cart.svg" alt="Купить"></span>Купить</button>
+          </div></div>
+        </div>
+      </div>     
+      <button class="nav-btn prev" id="btnPrev" type="button" aria-label="Назад">
+        <svg viewBox="0 0 16 16"><path d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z"/></svg>
+      </button>
+      <button class="nav-btn next" id="btnNext" type="button" aria-label="Вперёд">
+        <svg viewBox="0 0 16 16"><path d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"/></svg>
+      </button>
+    </div>
+  </div>
+    </section>
+    <section class="menu">
+      <nav class="categ-choco">
+        <ul class="list">
+          <li><a href="#" class="items">
+            <img src="img/coffee-beans_2302566.png" alt="dark" class="categicon">
+            <span>Тёмный</span>
+          </a></li>
+          <li><a href="#" class="items">
+            <img src="img/white-chocolate_10776161.png" alt="white" class="categicon">
+            <span>Светлый</span>
+          </a></li>
+          <li><a href="#" class="items">
+            <img src="img/chocolate_2600513.png" alt="sweet" class="categicon">
+            <span>Сладкий</span>
+          </a></li>
+          <li><a href="#" class="items">
+            <img src="img/chocolate-bar_7010945.png" alt="fruits" class="categicon">
+            <span>Фруктовый</span>
+          </a></li>
+          <li><a href="#" class="items">
+            <img src="img/chocolate-bar_7009569.png" alt="orexi" class="categicon">
+            <span>Ореховый</span>
+          </a></li><li><a href="#" class="items">
+            <img src="img/truffle_4841886.png" alt="truffle" class="categicon">
+            <span>Трюфель</span>
+          </a></li>
+        </ul>
+      </nav>
+    </section>
+    <section class="advantage">
+      <h2>Шоколадные удовольствия и услуги</h2>
+      <p>Мы любим создавать восхитительные моменты, которые становятся незабываемыми воспоминаниями. От шоколада ручной работы до индивидуальной упаковки — мы здесь для вас</p>
+      <div class="adv-grid">
+      <div class="adv">
+        <img src="img/Our Services.png" alt="Услуга" />
+        <p>При стоймости более 100$, доставка бесплатная</p>
+      </div>
+      <div class="adv">
+        <img src="img/Our Services (1).png" alt="Услуга" />
+        <p>Гарантированное возвращение денег</p>
+      </div>
+      <div class="adv">
+        <img src="img/Our Services (2).png" alt="Услуга" />
+        <p>Онлайн поддержка 24/7</p>
+      </div>
+      </div>
+    </section>
+    <section class="special">
+    <div class="specials-left">
+    <img src="img/logo-light.svg" alt="logo" class="specials-logo">
+    <h2>Специальное предложение</h2>
+    <div class="specials-timer"><span class="spec">02</span>:<span class="spec">23</span>:<span class="spec">29</span></div>
+    <a href="#" class="view-all">Посмотреть всё</a>
+    </div>
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <div class="offer-card">
+            <span class="discount-badge">8%</span>
+            <img src="img/milk-choco.png" alt="Milk chocolate">
+            <h3>Молочный шоколад</h3>
+            <div class="offer-bottom">
+              <div class="prices">
+                <s>1 200р</s>
+                <span class="new-price">1 000р</span>
+              </div>
+              <button class="cart-btn">🛒</button>
+            </div>
+            </div>
+      </div>
+    <div class="carousel-item">
+    <div class="offer-card">
+            <span class="discount-badge">10%</span>
+            <img src="img/dark-choco.png" alt="Dark chocolate">
+            <h3>Тёмный шоколад</h3>
+            <div class="offer-bottom">
+              <div class="prices">
+                <s>1 000р</s>
+                <span class="new-price">900 р</span>
+              </div>
+              <button class="cart-btn">🛒</button>
+            </div>
+          </div>
+      </div>
+    <div class="carousel-item">
+    <div class="offer-card">
+            <span class="discount-badge">5%</span>
+            <img src="img/milk-choco2.png" alt="Milk chocolate 2">
+            <h3>Молочный шоколад</h3>
+            <div class="offer-bottom">
+              <div class="prices">
+                <s>1 300р</s>
+                <span class="new-price">1 150р</span>
+              </div>
+              <button class="cart-btn">🛒</button>
+            </div>
+          </div>
+      </div>
+    <div class="carousel-item">
+      <div class="offer-card">
+            <span class="discount-badge">10%</span>
+            <img src="img/dark-choco2.png" alt="Dark chocolate">
+            <h3>Тёмный шоколад</h3>
+            <div class="offer-bottom">
+              <div class="prices">
+                <s>1 100р</s>
+                <span class="new-price"> 950р</span>
+              </div>
+              <button class="cart-btn">🛒</button>
+            </div>
+      </div>
+      </div>
+      </div>    
+       <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+    </section>
+    <section class="topselling">
+      <div class="title-sel">
+        <h2>Лидеры продаж</h2>
+        </div>
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+    <div class="carousel-inner">
+    <div class="carousel-item active">
+      <div class="tovar-card">
+        <img src="img/tovar1.png" alt="chocolate" gi/>
+        <h3>Пралине с фундуком.</h3>
+        <p>Нежная смесь фундука и шоколада.</p>
+        <p>1 200р</p>
+        <button><span>🛒</span>Добавить в корзину</button>
+      </div>
+      </div>
+      <div class="carousel-item">
+      <div class="tovar-card">
+        <img src="img/tovar2.png" alt="chocolate" />
+        <h3>Трюфельный шоколад</h3>
+        <p>Мягкий и вкусный, с кремовой начинкой.</p>
+        <p>2 000р</p>
+        <button><span>🛒</span>Добавить в корзину</button>
+      </div>
+      </div>
+      <div class="carousel-item">
+      <div class="tovar-card">
+        <img src="img/tovar3.png" alt="chocolate" />
+        <h3>Тёмный шоколад 85 %</h3>
+        <p>Насыщенный вкус для любителей тёмного шоколада.</p>
+        <p>1 500р</p>
+        <button><span>🛒</span>Добавить в корзину</button>
+      </div>
+      </div>
+      <div class="carousel-item">
+      <div class="tovar-card">
+        <img src="img/tovar4.png" alt="chocolate" />
+        <h3>Мятный шоколад</h3>
+        <p>Каждый раз освежающий кусочек</p>
+        <p>1 200р</p>
+        <button><span>🛒</span>Добавить в корзину</button>
+      </div>
+      </div>
+      <div class="carousel-item">
+      <div class="tovar-card">
+        <img src="img/tovar1.png" alt="chocolate" />
+        <h3>Пралине с фундуком.</h3>
+        <p>Нежная смесь фундука и шоколада.</p>
+        <p>1 200р</p>
+        <button><span>🛒</span>Добавить в корзину</button>
+      </div>
+      </div>
+      <div class="carousel-item">
+      <div class="tovar-card">
+        <img src="img/tovar2.png" alt="chocolate" />
+        <h3>Трюфельный шоколад</h3>
+        <p>Мягкий и вкусный, с кремовой начинкой.</p>
+        <p>2 000р</p>
+        <button><span>🛒</span>Добавить в корзину</button>
+      </div>
+      </div>
+      <div class="carousel-item">
+      <div class="tovar-card">
+        <img src="img/tovar3.png" alt="chocolate" />
+        <h3>Тёмный шоколад 85 %</h3>
+        <p>Насыщенный вкус для любителей тёмного шоколада.</p>
+        <p>1 500р</p>
+        <button><span>🛒</span>Добавить в корзину</button>
+      </div>
+      </div>
+      <div class="carousel-item">
+      <div class="tovar-card">
+        <img src="img/tovar4.png" alt="chocolate" />
+        <h3>Мятный шоколад</h3>
+        <p>Каждый раз освежающий кусочек</p>
+        <p>1 200р</p>
+        <button><span>🛒</span>Добавить в корзину</button>
+      </div>
+      </div>
+      </div>
+       <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+    </section>
+    <section class="story">
+      <div class="stury-left">
+      <div class="story-title">
+      <h3>Наша история</h3>
+      <h2>VelvetCacao</h2>
+      </div>
+      <div class="story-text">
+      <p>VelvetCacao началась с простой любви к шоколаду. Мы хотели создать уникальный опыт для тех, кто по-настоящему ценит настоящий вкус шоколада и умеет наслаждаться маленькими радостями жизни. Используя лучшие ингредиенты и традиционные методы, VelvetCacao создаёт шоколад, который не только радует вкусовые рецепторы, но и дарит ощущение уюта и радости с каждым кусочком. Наша история — это…</p>
+      <button>Read more</button>
+      </div>
+      </div>
+      <div class="story-img">
+      <img src="img/storyimg.png" alt="storyimg" />
+      </div>
+    </section>
+    <section class="more">
+      <h2>Попробуйте больше вкусов</h2>
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <div class="tovar-card">
+        <img src="img/tovar1.png" alt="chocolate" />
+        <h3>Пралине с фундуком.</h3>
+        <p>Нежная смесь фундука и шоколада.</p>
+        <p>1 200р</p>
+        <button><span>🛒</span>Добавить в корзину</button>
+      </div>
+      </div>
+      <div class="carousel-item">
+      <div class="tovar-card">
+        <img src="img/tovar2.png" alt="chocolate" />
+        <h3>Трюфельный шоколад</h3>
+        <p>Мягкий и вкусный, с кремовой начинкой.</p>
+        <p>2 000р</p>
+        <button><span>🛒</span>Добавить в корзину</button>
+      </div>
+      </div>
+      <div class="carousel-item">
+      <div class="tovar-card">
+        <img src="img/tovar3.png" alt="chocolate" />
+        <h3>Тёмный шоколад 85 %</h3>
+        <p>Насыщенный вкус для любителей тёмного шоколада.</p>
+        <p>1 500р</p>
+        <button><span>🛒</span>Добавить в корзину</button>
+      </div>
+      </div>
+      <div class="carousel-item">
+      <div class="tovar-card">
+        <img src="img/tovar4.png" alt="chocolate" />
+        <h3>Мятный шоколад</h3>
+        <p>Каждый раз освежающий кусочек</p>
+        <p>1 200р</p>
+        <button><span>🛒</span>Добавить в корзину</button>
+      </div>
+      </div>
+      <div class="carousel-item">
+      <div class="tovar-card">
+        <img src="img/tovar1.png" alt="chocolate" />
+        <h3>Пралине с фундуком.</h3>
+        <p>Нежная смесь фундука и шоколада.</p>
+        <p>1 200р</p>
+        <button><span>🛒</span>Добавить в корзину</button>
+      </div>
+      </div>
+      <div class="carousel-item">
+      <div class="tovar-card">
+        <img src="img/tovar2.png" alt="chocolate" />
+        <h3>Трюфельный шоколад</h3>
+        <p>Мягкий и вкусный, с кремовой начинкой.</p>
+        <p>2 000р</p>
+        <button><span>🛒</span>Добавить в корзину</button>
+      </div>
+      </div>
+      <div class="carousel-item">
+      <div class="tovar-card">
+        <img src="img/tovar3.png" alt="chocolate" />
+        <h3>Тёмный шоколад 85 %</h3>
+        <p>Насыщенный вкус для любителей тёмного шоколада.</p>
+        <p>1 500р</p>
+        <button><span>🛒</span>Добавить в корзину</button>
+      </div>
+      </div>
+      <div class="carousel-item">
+      <div class="tovar-card">
+        <img src="img/tovar4.png" alt="chocolate" />
+        <h3>Мятный шоколад</h3>
+        <p>Каждый раз освежающий кусочек</p>
+        <p>1 200р</p>
+        <button><span>🛒</span>Добавить в корзину</button>
+      </div>
+      </div>
+      </div>
+     <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+    </section>
+    <section class="review">
+      <h2>Что думают о нас наши покупатели</h2>
+      <img src="img/Frame 1018.png" alt ="coment" width="1000px" height="400px"/>
+    </section>
+    <section class="articles">
+      <h2>Статьи про шеколад</h2>
+      <div class="art-row">
+      <div class="card-art">
+        <img src="img/art.png" alt="chocolate" />
+        <h3>Название</h3>
+        <p>Описание</p>
+        <p>Дата</p>
+        <button>Увидеть больше</button>
+      </div>
+      <div class="card-art">
+        <img src="img/art1.png" alt="chocolate" />
+        <h3>Название</h3>
+        <p>Описание</p>
+        <p>Дата</p>
+        <button>Увидеть больше</button>
+      </div>
+      <div class="card-art">
+        <img src="img/art2.png" alt="chocolate" />
+        <h3>Название</h3>
+        <p>Описание</p>
+        <p>Дата</p>
+        <button>Увидеть больше</button>
+      </div>
+      <div class="card-art">
+        <img src="img/art3.png" alt="chocolate" />
+        <h3>Название</h3>
+        <p>Описание</p>
+        <p>Дата</p>
+        <button>Увидеть больше</button>
+      </div>
+      </div>
+      <button class="btn-all">⮕ Увидеть всё</button>
+    </section>
+    <section class="FAQ">
+      <h2>Часто задаваемые вопросы</h2>
+      <details class="faq-item">
+      <summary>Вы осуществляете международную доставку?</summary>
+      <p>Да, мы доставляем в разные страны. Подробности о сроках и стоимости для вашей страны — в разделе «Доставка».</p>
+      </details>
+    <details class="faq-item">
+      <summary>Могу ли я оформить коробку VelvetCacao на заказ?</summary>
+      <p>Да. Можно выбрать наполнение, добавить короткую открытку и подобрать стиль упаковки. Просто напишите пожелания при оформлении заказа.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Подходят ли шоколадки VelvetCacao для людей с аллергией?</summary>
+      <p>Проверяйте список ингредиентов на упаковке. Мы не гарантируем, что все продукты не содержат орехи, молоко и другие аллергены. При серьёзной аллергии напишите нам перед заказом.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Что делать, если заказ повреждён или собран неверно?</summary>
+      <p>Сфотографируйте повреждение и этикетку на коробке и отправьте на support@velvetcacao.com. Мы заменим коробку или вернём деньги.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Есть ли у вас веганские варианты или без молочных продуктов?</summary>
+      <p>Да, есть сорта из чистого тёмного шоколада — без молочных компонентов. Такие позиции отмечены значком «V».</p>
+    </details>
+    </section>
+    <footer>
+      <div class="footer-container">
+      <div class="about-block">
+        <img src="logo-light.svg" alt="VelvetCacao Logo" />
+        <p>
+          VelvetCacao создаёт шоколад с бархатистой текстурой и яркими, необычными вкусами. 
+          Мы хотим, чтобы каждый момент был чуть более сладким — для себя или для тех, кого любишь.
+        </p>
+      </div>
+      <div class="col">
+        <h4>Сервис</h4>
+        <ul>
+          <li><a href="#">Отслеживание заказа</a></li>
+          <li><a href="#">Доставка</a></li>
+          <li><a href="#">Возврат</a></li>
+          <li><a href="#">Подарочные карты</a></li>
+          <li><a href="#">Вопросы и ответы</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h4>Компания</h4>
+        <ul>
+          <li><a href="#">О нас</a></li>
+          <li><a href="#">Проекты</a></li>
+          <li><a href="#">Блог</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h4>Контакты</h4>
+        <div class="contact-item">VelvetCacao01@gmail.com</div>
+        <div class="contact-item">VelvetCacao02@gmail.com</div>
+        <div class="contact-item">+7 999 999-99-99</div>
+        <div class="contact-item">+7 888 888-88-88</div>
+      </div>
+      <div class="col">
+        <h4>Следите за нами</h4>
+        <div>
+          <a href="#">F</a>
+          <a href="#">I</a>
+          <a href="#">Y</a>
+        </div>
+        <h4 style="margin-top: 18px; font-size: 0.9rem;">Принимаем карты</h4>
+        <div class="payment">
+          <span class="card-box visa">VISA</span>
+          <span class="card-box mir">MIR</span>
+          <span class="card-box mc">MC</span>
+          <span class="card-box paypal">PayPal</span>
+        </div>
+      </div>
+    </div>
+    </footer>
+    <div class="copyright">© 2012 – 2024 VelvetCacao. Все права защищены.</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="js/carousel.js"></script>
+  </body>
+</html>
